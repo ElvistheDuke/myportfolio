@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+.redPurpleGradient {
+  /* background: linear-gradient(90deg, #ff00cc 0%, #333399 100%); */
+  background: #dc143c;
+  background: linear-gradient(
+    135deg,
+    rgba(220, 20, 60, 1) 0%,
+    rgba(128, 0, 128, 1) 100%
+  );
+}
+
+@layer utilities {
+  /* For Webkit browsers */
+  .scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .scrollbar::-webkit-scrollbar-thumb {
+    background: red; /* Tailwind color e.g. indigo-600 */
+  }
+
+  .scrollbar::-webkit-scrollbar-track {
+    background: transparent; /* gray-200 */
+  }
+}
